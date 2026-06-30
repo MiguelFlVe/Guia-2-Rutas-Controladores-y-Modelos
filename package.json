@@ -1,0 +1,32 @@
+{
+  "name": "guia2",
+  "version": "1.0.0",
+  "description": "",
+  "main": "app.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "nodemon app.js",
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/MiguelFlVe/Guia-2-Rutas-Controladores-y-Modelos.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/MiguelFlVe/Guia-2-Rutas-Controladores-y-Modelos/issues"
+  },
+  "homepage": "https://github.com/MiguelFlVe/Guia-2-Rutas-Controladores-y-Modelos#readme",
+  "devDependencies": {
+    "cors": "^2.8.6",
+    "curl": "^0.1.4",
+    "express": "^5.2.1",
+    "nodemon": "^3.1.14",
+    "vite": "^8.1.2"
+  }
+}
